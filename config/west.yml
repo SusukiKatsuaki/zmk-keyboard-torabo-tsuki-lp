@@ -7,7 +7,7 @@ manifest:
     - name: tak-2025
       url-base: https://github.com/tak-2025
     - name: susuki
-      url-base: https://github.com
+      url-base: https://github.com/SusukiKatsuaki
 
   projects:
     - name: zmk
